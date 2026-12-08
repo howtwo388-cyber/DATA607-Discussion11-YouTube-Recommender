@@ -1,5 +1,3 @@
-
-cat > README.md <<'EOF'
 # DATA 607 – Discussion 11: YouTube Recommendation System
 
 **Course:** DATA 607 – Fall 2026  
@@ -71,4 +69,3 @@ ChatGPT was used to help organize the analysis, research public sources, and imp
 Patricio Romero  
 CUNY School of Professional Studies  
 DATA 607 – Fall 2026
-EOF
